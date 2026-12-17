@@ -6,6 +6,10 @@ Herramienta de escritorio para Windows que permite comprobar la conectividad TCP
 
 [English](README.md)
 
+[Descargar para Windows (x64)](https://github.com/xytsource/Test-NetCatnection/releases/latest)
+
+En Assets, descarga el ZIP que termina en `windows-x64-release.zip`, extráelo y abre `Test-NetCatnection.exe`. No necesitas instalar Python.
+
 ![Vista previa de la interfaz](docs/interface.png)
 
 ## Funciones
@@ -17,8 +21,6 @@ Herramienta de escritorio para Windows que permite comprobar la conectividad TCP
 - Ventana compacta, redimensionable y con indicadores visuales de conexión.
 
 ## Uso
-
-Si existe una versión compilada en **Releases**, descarga el ZIP para Windows, extráelo y ejecuta `Test-NetCatnection.exe`.
 
 Para ejecutar desde el código, instala Python 3.12 con Tkinter y utiliza `Iniciar.bat`.
 
