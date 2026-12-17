@@ -6,6 +6,10 @@ A compact Windows desktop utility for testing TCP connectivity to IP addresses. 
 
 [Español](README.es.md) · [Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md)
 
+[Download for Windows (x64)](https://github.com/xytsource/Test-NetCatnection/releases/latest)
+
+Under Assets, download the ZIP ending in `windows-x64-release.zip`, extract it, and run `Test-NetCatnection.exe`. No separate Python installation is required.
+
 ![Test-NetCatnection interface preview](docs/interface.png)
 
 ## Features
@@ -18,10 +22,6 @@ A compact Windows desktop utility for testing TCP connectivity to IP addresses. 
 - Compact, resizable window with a pixel-art connection status indicator.
 
 ## Getting started
-
-### Windows executable
-
-If a binary release is available, download the Windows ZIP from the repository's **Releases** section, extract it, and run `Test-NetCatnection.exe`. A compatible standalone build does not require a separate Python installation.
 
 ### Run from source
 
